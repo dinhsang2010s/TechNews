@@ -1,3 +1,0 @@
-# TechNews
-# TechNews
-# TechNews
